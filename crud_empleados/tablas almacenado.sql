@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS empresa;
+
+USE empresa;
+
+CREATE TABLE empleados (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    salario DECIMAL(10, 2),
+    activo BOOLEAN DEFAULT TRUE
+);
